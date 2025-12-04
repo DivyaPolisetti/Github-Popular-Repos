@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.language-filter-item {
+  margin: 10px;
+}
+.language-button {
+  font-size: 16px;
+  font-family: 'Roboto';
+  font-weight: 500;
+  color: #0f172a;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+@media screen and (min-width: 768px) {
+  .language-button {
+    font-size: 18px;
+  }
+}
+.active-button {
+  color: #0284c7;
+  font-size: 16px;
+  font-family: 'Roboto';
+  padding: 4px 12px 4px 12px;
+  background-color: transparent;
+  border: 1px solid #0284c7;
+  border-radius: 12px;
+}

@@ -1,0 +1,58 @@
+/* Write your CSS here */
+.github-popular-repos-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.app-heading {
+  font-size: 40px;
+  font-family: 'Lobster';
+  font-weight: 700;
+  margin-top: 30px;
+}
+@media screen and (min-width: 768px) {
+  .app-heading {
+    font-size: 50px;
+    margin-top: 45px;
+  }
+}
+.laguage-filters-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+@media screen and (min-width: 768px) {
+  .repositories-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+}
+.failure-view-image {
+  width: 100px;
+  height: 100px;
+}
+@media screen and (min-width: 768px) {
+  .failure-view-image {
+    width: 200px;
+    height: 200px;
+  }
+}
+.failure-heading
+{
+  font-size: 25px;
+  font-family: "Lobster";
+  font-weight: 600;
+  color:  #0f172a;
+}
+@media screen and (min-width:768px)
+{
+  .failure-heading 
+  {
+    font-size: 30px;
+  }
+}
